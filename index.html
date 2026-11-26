@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Join Josh's Usuals: get a free dog after 9 visits at Josh's Hot Dogs in Northbrook.">
+<meta property="og:title" content="Join Josh's Usuals">
+<meta property="og:description" content="Get a free dog after 9 visits, and we'll remember your usual order.">
+<link rel="icon" href="https://fonts.gstatic.com/s/e/notoemoji/latest/1f32d/512.png">
+<title>Join Josh's Usuals</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Lora:wght@400;700&family=Yellowtail&display=swap" rel="stylesheet">
+<style>
+:root{--tomato:#B8292B;--tomato-deep:#8A1F17;--mustard:#F0BE2B;--mustard-tint:#FBEAB4;--relish:#5E9612;
+  --cream:#FBF4E4;--paper:#FFFDF7;--rule-strong:#8C7F66;--ink:#231F1C;--ink-muted:#5A514A}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cream);color:var(--ink);font:16px/1.5 Lora,Georgia,serif;min-height:100vh;padding:28px 16px 40px}
+.hidden{display:none!important}
+.box{max-width:520px;margin:0 auto;background:var(--paper);border:2px solid var(--ink);border-radius:14px;padding:26px 24px 22px;
+  box-shadow:0 2px 0 rgba(35,31,28,.12),0 8px 24px rgba(35,31,28,.08);text-align:center}
+.box img{height:72px;margin-bottom:6px}
+.script{font:400 36px/1.1 Yellowtail,cursive;color:var(--tomato)}
+.lead{color:var(--ink-muted);margin:8px auto 20px;max-width:26em}
+form{text-align:left}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:440px){.two{grid-template-columns:1fr}}
+.field{margin-bottom:12px}
+.field label{display:block;font:500 13px/1.2 Oswald,sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-bottom:5px}
+input[type=text],input[type=tel],input[type=email],select{width:100%;font:17px/1.2 Lora,Georgia,serif;color:var(--ink);background:#fff;
+  border:2px solid var(--rule-strong);border-radius:10px;padding:11px 12px;min-height:48px;appearance:none;-webkit-appearance:none}
+select{background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);
+  background-position:calc(100% - 18px) 50%,calc(100% - 12px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:34px}
+input:focus,select:focus{outline:3px solid var(--mustard);outline-offset:1px;border-color:var(--ink)}
+.bad input{border-color:var(--tomato);background:#FFF4F2}
+.check{display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:start;font-size:13px;color:var(--ink-muted);cursor:pointer;margin:4px 0 14px}
+.check b{color:var(--ink)}
+.check input{appearance:none;-webkit-appearance:none;width:26px;height:26px;border:2px solid var(--ink);border-radius:7px;background:#fff;display:grid;place-items:center;cursor:pointer}
+.check input:checked{background:var(--relish)}
+.check input:checked::after{content:"";width:7px;height:13px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.err{min-height:0;color:var(--tomato-deep);font-weight:700;font-size:14px;margin-bottom:10px}
+.err:empty{display:none}
+.go{width:100%;min-height:56px;border:2px solid var(--ink);border-radius:12px;background:var(--tomato);color:#fff;
+  font:700 20px/1 Oswald,sans-serif;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;box-shadow:0 4px 0 var(--ink)}
+.go:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+.go[disabled]{opacity:.7;cursor:wait}
+.fine{font-size:12px;color:var(--ink-muted);text-align:center;margin-top:12px}
+.trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.done h2{font:700 34px/1.05 Oswald,sans-serif;text-transform:uppercase;margin:6px 0 10px}
+.done p{color:var(--ink-muted);max-width:24em;margin:0 auto 8px}
+</style>
+</head>
+<body>
+<div class="box">
+  <img src="data:image/webp;base64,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" alt="Josh's Hot Dogs">
+  <div id="signup-view">
+    <div class="script">Welcome to the Usuals!</div>
+    <p class="lead">Get a free dog after 9 visits, and we'll remember your usual order.</p>
+    <form id="f" novalidate>
+      <div class="field" data-f="phone"><label for="phone">Your phone number *</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="(847) 555-0123" maxlength="16"></div>
+      <div class="two">
+        <div class="field" data-f="first"><label for="first">First name *</label><input id="first" name="first" type="text" autocomplete="given-name" autocapitalize="words" maxlength="40"></div>
+        <div class="field" data-f="last"><label for="last">Last name *</label><input id="last" name="last" type="text" autocomplete="family-name" autocapitalize="words" maxlength="40"></div>
+      </div>
+      <div class="two">
+        <div class="field" data-f="email"><label for="email">Email (optional)</label><input id="email" name="email" type="email" autocomplete="email" autocapitalize="off" maxlength="120"></div>
+        <div class="field"><label for="month">Birthday month (optional)</label>
+          <select id="month" name="month"><option value="">Month&hellip;</option><option>January</option><option>February</option><option>March</option><option>April</option><option>May</option><option>June</option><option>July</option><option>August</option><option>September</option><option>October</option><option>November</option><option>December</option></select></div>
+      </div>
+      <label class="check"><input type="checkbox" name="text"><span><b>Yes, text me</b> deals, reminders and Usual of the Month news from Josh&rsquo;s Hot Dogs. Up to 4 texts a month. Msg &amp; data rates may apply. Reply STOP to opt out anytime. Not required to join.</span></label>
+      <div class="trap" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
+      <div class="err" id="err" role="alert"></div>
+      <button class="go" type="submit" id="go">Join the Usuals</button>
+      <p class="fine">We only use your info for the Usuals. We never sell it.</p>
+    </form>
+  </div>
+  <div id="done-view" class="done hidden">
+    <div class="script">You're a Usual!</div>
+    <h2 id="doneTitle">Welcome!</h2>
+    <p id="doneText">Just give your phone number at the counter on every visit to get your punch.</p>
+  </div>
+</div>
+<script>
+(function(){
+  var f = document.getElementById('f'), go = document.getElementById('go'), err = document.getElementById('err');
+  f.phone.addEventListener('input', function(){
+    var d = this.value.replace(/\D/g,''); if (d.length === 11 && d[0] === '1') d = d.slice(1); d = d.slice(0,10);
+    this.value = d.length > 6 ? '('+d.slice(0,3)+') '+d.slice(3,6)+'-'+d.slice(6) : d.length > 3 ? '('+d.slice(0,3)+') '+d.slice(3) : d;
+  });
+  f.addEventListener('input', function(e){ var b = e.target.closest('[data-f]'); if (b) b.classList.remove('bad'); });
+  function fail(field, msg){
+    err.textContent = msg;
+    var b = field && f.querySelector('[data-f="'+field+'"]');
+    if (b) { b.classList.add('bad'); b.querySelector('input').focus(); }
+  }
+  function check(v){
+    var d = v.phone.replace(/\D/g,''); if (d.length === 11 && d[0] === '1') d = d.slice(1);
+    if (d.length !== 10) return ['phone','Enter a 10-digit phone number.'];
+    if (!v.first.trim()) return ['first','Enter your first name.'];
+    if (!v.last.trim()) return ['last','Enter your last name.'];
+    if (v.email.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.email.trim())) return ['email','Check your email address.'];
+    return null;
+  }
+  var ENDPOINT = 'https://script.google.com/macros/s/AKfycby-HDyFls7bZ3_GyJeNDiF67QMOrhS16MuvF_f9DeUElF5AllphOZ7FJnCDxyX6q9NO/exec';
+  function send(v, ok, bad){
+    if (window.previewBackend) return window.previewBackend(v).then(ok, bad);
+    // Plain-text body = a "simple" request, so no CORS preflight; Apps Script answers with JSON.
+    // Try twice: phone networks drop requests sometimes, and the Sheet never adds the same number twice.
+    var post = function(){ return fetch(ENDPOINT, { method: 'POST', body: JSON.stringify(v), redirect: 'follow' })
+      .then(function(r){ return r.json(); }); };
+    post().catch(function(){ return post(); }).then(ok, bad);
+  }
+  f.addEventListener('submit', function(e){
+    e.preventDefault(); err.textContent = '';
+    f.querySelectorAll('.bad').forEach(function(b){ b.classList.remove('bad'); });
+    var v = { phone: f.phone.value, first: f.first.value, last: f.last.value, email: f.email.value,
+      month: f.month.value, text: f.text.checked, website: f.website.value };
+    var bad = check(v); if (bad) return fail(bad[0], bad[1]);
+    go.disabled = true; go.textContent = 'Signing you up…';
+    send(v, function(res){
+      go.disabled = false; go.textContent = 'Join the Usuals';
+      if (!res || !res.ok) return fail(res && res.field, (res && res.error) || 'Something went wrong. Please try again.');
+      document.getElementById('doneTitle').textContent = res.first ? 'Welcome, ' + res.first + '!' : 'Welcome!';
+      if (res.existing) document.getElementById('doneText').textContent = "That number is already a Usual, so you're all set. Just give it at the counter on every visit.";
+      document.getElementById('signup-view').classList.add('hidden');
+      document.getElementById('done-view').classList.remove('hidden');
+      window.scrollTo(0, 0);
+    }, function(){
+      go.disabled = false; go.textContent = 'Join the Usuals';
+      fail('', 'We couldn’t reach Josh’s right now. Check your connection and try again.');
+    });
+  });
+})();
+</script>
+</body>
+</html>
